@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from "react";
+import markUrl from "./mark.svg?no-inline";
 
 const NAV = [
   { id: "about", label: "About" },
@@ -273,7 +274,7 @@ function Header() {
           aria-label="Pushpak Roy home"
           onClick={() => setOpen(false)}
         >
-          <img src="/mark.svg" width="44" height="30" alt="" />
+          <img src={markUrl} width="44" height="30" alt="" />
         </a>
         <a
           className="resume"
