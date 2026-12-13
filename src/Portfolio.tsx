@@ -22,15 +22,6 @@ const SKILLS = [
 
 const EXPERIENCE = [
   {
-    title: "Deal Analyst",
-    company: "Dilawri Group of Companies",
-    location: "Mississauga, ON",
-    dates: "Apr 2026 - Jul 2026",
-    bullets: [
-      "Reconciled over 150 transactions a month in CDK and One-Eighty. Worked across teams to resolve pricing discrepancies, missing documents and posting errors",
-    ],
-  },
-  {
     title: "VR Developer Intern",
     company: "Besound Studios",
     location: "Toronto, ON",
@@ -112,12 +103,6 @@ const EDUCATION = [
     location: "Brampton, ON",
     dates: "2023 - 2025",
     note: "GPA: 3.9/4.0",
-  },
-  {
-    degree: "Bachelor of Commerce in Accounting",
-    school: "University of Toronto",
-    location: "Mississauga, ON",
-    dates: "2019 - 2023",
   },
 ];
 
@@ -436,9 +421,9 @@ export function Portfolio() {
             </h1>
             <p className="role">Software Developer</p>
             <p className="bio">
-              I build full-stack apps and AI tools for personal finance. My
-              background spans computer science, accounting, and VR development
-              with Unity.
+              I’m a computer science graduate who builds full-stack apps and AI
+              tools for personal finance. I’ve also developed VR training
+              simulations in Unity with C#.
             </p>
             <div className="actions">
               <a className="primary" href="#projects">

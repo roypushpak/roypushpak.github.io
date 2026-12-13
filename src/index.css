@@ -10,7 +10,7 @@
 }
 :root {
   --bg: #060e1c;
-  --mint: #5df5ca;
+  --accent: #ff9a4a;
   --border: #203046;
   --muted: #b0bfd3;
   --bar: 76px;
@@ -33,11 +33,11 @@
   }
 }
 ::selection {
-  background: #136661;
+  background: #954008;
   color: white;
 }
 :focus-visible {
-  outline: 2px solid var(--mint);
+  outline: 2px solid var(--accent);
   outline-offset: 5px;
 }
 .wrap {
@@ -86,7 +86,7 @@ h1 span,
 .role,
 .organization,
 .section-title button {
-  color: var(--mint);
+  color: var(--accent);
 }
 nav a[aria-current]::after {
   content: "";
@@ -109,18 +109,18 @@ nav a[aria-current]::after {
   order: 2;
   font-size: 14px;
   font-weight: 550;
-  border: 1px solid #5df5ca90;
+  border: 1px solid #ff9a4a90;
   padding: 9px 17px;
   border-radius: 8px;
-  color: var(--mint);
+  color: var(--accent);
 }
 .resume svg,
 .location svg {
   width: 17px;
 }
 .resume:hover {
-  background: #5df5ca14;
-  border-color: var(--mint);
+  background: #ff9a4a14;
+  border-color: var(--accent);
 }
 .toggle {
   display: none;
@@ -180,7 +180,7 @@ h1 {
   margin-top: 34px;
 }
 .primary {
-  background: var(--mint);
+  background: var(--accent);
   color: #031724;
   font-weight: 650;
   border-radius: 8px;
@@ -190,7 +190,7 @@ h1 {
 }
 .primary:hover {
   color: #021928;
-  background: #98ffe4;
+  background: #ffbc80;
 }
 .socials {
   gap: 20px;
@@ -226,7 +226,7 @@ h2::before {
   font-family: monospace;
   font-size: 0.74em;
   letter-spacing: -0.16em;
-  color: var(--mint);
+  color: var(--accent);
   font-weight: 700;
   margin-right: 0.1em;
 }
@@ -318,7 +318,7 @@ h3 {
   gap: 7px;
 }
 .links .demo {
-  color: var(--mint);
+  color: var(--accent);
 }
 .entry {
   display: grid;
@@ -331,7 +331,7 @@ h3 {
   margin-left: 18px;
 }
 .entry li::marker {
-  color: var(--mint);
+  color: var(--accent);
 }
 .entry ul:not(.tags) li + li {
   margin-top: 10px;
